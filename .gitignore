@@ -1,0 +1,54 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 测试与工具缓存 ----
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ---- 构建产物（可由 README 中的 PyInstaller 命令重新生成）----
+build/
+dist/
+*.exe
+
+# ---- PyInstaller 工作目录与历史备份，仅保留 .spec 构建配置 ----
+build_tmp/*
+!build_tmp/*.spec
+
+# ---- 运行时数据（含真实公网 IP 记录，不入库）----
+ip_history.json
+ip_monitor_config.json
+*.log
+
+# ---- 本地离线 GeoIP 数据文件（体积大且可重新下载）----
+*.dat.gz
+*.dat
+
+# ---- Agent 工作区文件（非本项目源码）----
+.agent_history/
+.office-claw/
+.workbuddy/
+coding_memory/
+agents/
+skills/
+todo/
+messages/
+context/
+memory/
+AGENT.md
+SOUL.md
+IDENTITY.md
+USER.md
+HEARTBEAT.md
+BACKLOG.md
+docs/SOP.md
+docs/features/
+docs/decisions/
+docs/discussions/
