@@ -8,8 +8,10 @@
 
 预编译的可执行文件在 [Releases](https://github.com/yunqi-meng/IP/releases)：
 
-- `IP检测.exe`：图形界面版，双击或用 `启动IP检测.bat` 启动。
+- `IP-Monitor-Pro.exe`：图形界面版，双击运行；或改名为 `IP检测.exe` 放进项目目录后用 `启动IP检测.bat` 启动。
 - `ipcli.exe`：命令行版，用于 `--self` / `--lookup` / `--diagnostics`。
+
+> Release 资产名用 ASCII 是因为 GitHub 会把文件名里的中文字符剥掉（`IP检测.exe` 会被存成 `IP.exe`）。
 
 ## 主要功能
 
