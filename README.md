@@ -2,6 +2,15 @@
 
 一个面向 Windows 的深色桌面 IP 检测工具，使用 Python + Tkinter 构建。它在原有实时 IP 监控基础上增加多源情报、批量查询、网络诊断、结果导出和配置持久化。
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## 下载
+
+预编译的可执行文件在 [Releases](https://github.com/yunqi-meng/IP/releases)：
+
+- `IP检测.exe`：图形界面版，双击或用 `启动IP检测.bat` 启动。
+- `ipcli.exe`：命令行版，用于 `--self` / `--lookup` / `--diagnostics`。
+
 ## 主要功能
 
 - **实时公网 IP**：IPv4 归属地、运营商、ASN、时区、经纬度，以及代理 / 托管 / 移动网络标记。
@@ -147,4 +156,8 @@ python -m PyInstaller --noconfirm --clean --distpath build_tmp/dist_console buil
 ## 开源参考
 
 详细选型、许可证和集成决策见 [docs/open-source-research.md](docs/open-source-research.md)。
+
+## 许可证
+
+[MIT](LICENSE)
 
